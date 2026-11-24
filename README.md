@@ -1,0 +1,18 @@
+---
+project: quote-pulse
+category: Vertical B2B SaaS & CNC Quoting Intelligence
+verified: true
+_synthetic: false
+preservation: 100.0%
+---
+
+# QuotePulse — Deterministic Machine Shop Quoting Intelligence & Variance Engine
+
+**QuotePulse** is a turnkey vertical SaaS & Go-To-Market kit built for **Independent US CNC & Job Machine Shops** ($149/month per shop flat-rate pricing model).
+
+## Core Architecture (Zero-Float Setup & Margin Precision)
+* **`app/quoting_engine.py`**: 28-digit `Decimal` Quoted-vs-Actual variance calculator (integer minutes & cents — eliminates IEEE 754 float drift on CNC setup/run margin erosion).
+* **`app/main.py`**: 1-Click Win/Loss Capture (`won`, `lost_price`, `lost_lead_time`, `ghosted`) & basis-point Quote Hit Rate diagnostics.
+* **`db/schema.sql`**: PostgreSQL / Supabase schema for ERP-agnostic CSV job imports.
+* **`docs/`**: CNC Estimator Sales Playbook & Non-ERP Overlay Positioning Guide.
+* **`tests/`**: Pytest deterministic verification suite.
