@@ -16,3 +16,6 @@ preservation: 100.0%
 * **`db/schema.sql`**: PostgreSQL / Supabase schema for ERP-agnostic CSV job imports.
 * **`docs/`**: CNC Estimator Sales Playbook & Non-ERP Overlay Positioning Guide.
 * **`tests/`**: Pytest deterministic verification suite.
+
+## Commercial Source Code & Private Repo Access ($199)
+Instant read-only GitHub repository provisioning via Stripe, Apple Pay, or PayPal: **[Buy QuotePulse CNC Commercial Kit ($199) ↗](https://app.lava.top/products/156bb2f1-d134-4852-a4a1-c25b404ff556)**
