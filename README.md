@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/quote-pulse-demo)](https://m8ven.ai/mcp/apumiaaifund/quote-pulse-demo?s=readme)
+
 ---
 project: quote-pulse
 category: Vertical B2B SaaS & CNC Quoting Intelligence
